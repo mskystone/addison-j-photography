@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Addison J. Photography — Houston, TX</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400;1,500&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+:root{--warm:#2c1810;--sand:#c4a882;--cream:#faf7f2;--light:#f0ece5;--dark:#1a0f0a;}
+body{font-family:'Lato',sans-serif;background:var(--cream);color:var(--warm);}
+.demo-banner{background:var(--sand);color:#fff;text-align:center;padding:11px 20px;font-size:13px;font-weight:700;letter-spacing:.06em;}
+.demo-banner a{color:#fff;text-decoration:underline;}
+nav{background:var(--cream);padding:20px 48px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #e8ddd0;}
+.logo{font-family:'Cormorant Garamond',serif;font-size:26px;color:var(--warm);letter-spacing:.04em;}
+.logo em{font-style:italic;color:var(--sand);}
+.logo small{display:block;font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:#aaa;font-family:'Lato',sans-serif;font-weight:400;}
+.nav-links a{color:#888;text-decoration:none;margin-left:28px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;font-weight:400;}
+.hero{background:linear-gradient(160deg,#f5ede0 0%,var(--light) 50%,#ede4d8 100%);padding:110px 48px 100px;text-align:center;}
+.hero-tag{font-size:11px;letter-spacing:.25em;color:var(--sand);text-transform:uppercase;margin-bottom:20px;font-weight:700;}
+.hero h1{font-family:'Cormorant Garamond',serif;font-size:76px;line-height:1.05;color:var(--warm);margin-bottom:20px;font-weight:600;}
+.hero h1 em{color:var(--sand);font-style:italic;}
+.hero-sub{font-size:16px;color:#777;max-width:520px;margin:0 auto 40px;line-height:1.9;font-weight:300;}
+.hero-btns{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;}
+.btn-warm{background:var(--warm);color:#fff;padding:14px 40px;text-decoration:none;font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;}
+.btn-outline{border:1px solid var(--sand);color:var(--sand);padding:13px 38px;text-decoration:none;font-size:12px;letter-spacing:.1em;text-transform:uppercase;font-weight:700;}
+.divider{width:40px;height:1px;background:var(--sand);margin:0 auto 16px;}
+section{padding:80px 48px;}
+.section-title{font-family:'Cormorant Garamond',serif;font-size:48px;text-align:center;color:var(--warm);margin-bottom:10px;}
+.section-title em{color:var(--sand);font-style:italic;}
+.section-sub{text-align:center;font-size:11px;letter-spacing:.2em;color:#bbb;text-transform:uppercase;margin-bottom:52px;}
+.specialties{background:var(--cream);}
+.spec-grid{max-width:960px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:28px;}
+.spec-card{text-align:center;padding:32px 20px;background:var(--light);}
+.spec-icon{font-size:36px;margin-bottom:16px;}
+.spec-card h3{font-family:'Cormorant Garamond',serif;font-size:22px;color:var(--warm);margin-bottom:8px;}
+.spec-card p{font-size:13px;color:#888;line-height:1.7;font-weight:300;}
+.process{background:var(--light);}
+.process-steps{max-width:900px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:24px;}
+.step{text-align:center;padding:24px;}
+.step-num{width:48px;height:48px;border-radius:50%;background:var(--sand);color:#fff;font-family:'Cormorant Garamond',serif;font-size:24px;display:flex;align-items:center;justify-content:center;margin:0 auto 16px;}
+.step h3{font-family:'Cormorant Garamond',serif;font-size:20px;color:var(--warm);margin-bottom:8px;}
+.step p{font-size:13px;color:#888;line-height:1.6;font-weight:300;}
+.reviews{background:var(--cream);}
+.reviews-grid{max-width:900px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px;}
+.review{background:var(--light);padding:28px;border-left:2px solid var(--sand);}
+.stars{color:var(--sand);font-size:14px;margin-bottom:10px;}
+.review p{font-size:14px;color:#666;line-height:1.8;font-style:italic;font-weight:300;margin-bottom:12px;}
+.reviewer{font-size:11px;color:var(--sand);font-weight:700;letter-spacing:.1em;text-transform:uppercase;}
+.contact{background:var(--warm);}
+.contact-inner{max-width:660px;margin:0 auto;text-align:center;}
+.contact .section-title{color:var(--cream);}
+.contact .section-title em{color:var(--sand);}
+.contact-grid{display:flex;justify-content:center;gap:40px;flex-wrap:wrap;margin:32px 0;}
+.contact-item h4{font-size:11px;letter-spacing:.18em;color:var(--sand);text-transform:uppercase;font-weight:700;margin-bottom:6px;}
+.contact-item p,.contact-item a{font-size:14px;color:#ccc;text-decoration:none;line-height:1.6;font-weight:300;}
+.book-btn{display:inline-block;background:var(--sand);color:#fff;padding:15px 52px;font-size:13px;font-weight:700;text-decoration:none;margin-top:16px;letter-spacing:.12em;text-transform:uppercase;}
+footer{background:var(--dark);text-align:center;padding:24px;font-size:12px;color:#666;}
+</style>
+</head>
+<body>
+<div class="demo-banner">WEBSITE PREVIEW — Contact <a href="mailto:morgan@skystonedigital.com">morgan@skystonedigital.com</a> to claim this site</div>
+<nav>
+  <div class="logo">Addison <em>J.</em> Photography<small>Houston, Texas</small></div>
+  <div class="nav-links">
+    <a href="#">Portfolio</a><a href="#">Services</a><a href="#">Reviews</a><a href="#">Book</a>
+  </div>
+</nav>
+<div class="hero">
+  <div class="hero-tag">Houston, TX · Weddings · Portraits · Events</div>
+  <h1>Moments That<br>Last <em>Forever</em></h1>
+  <p class="hero-sub">Houston wedding, portrait, and event photography by Kory Addison. Authentic, emotional, and beautifully lit imagery that tells your story the way you lived it.</p>
+  <div class="hero-btns">
+    <a href="#" class="btn-warm">Book a Session</a>
+    <a href="#" class="btn-outline">View Portfolio</a>
+  </div>
+</div>
+<section class="specialties">
+  <div class="section-title">What I <em>Photograph</em></div>
+  <div class="divider"></div>
+  <p class="section-sub">Every milestone · Every emotion · Every detail</p>
+  <div class="spec-grid">
+    <div class="spec-card"><div class="spec-icon">💍</div><h3>Weddings</h3><p>Full-day wedding coverage that captures every emotion, detail, and spontaneous moment.</p></div>
+    <div class="spec-card"><div class="spec-icon">💑</div><h3>Engagements</h3><p>Relaxed, natural engagement sessions in Houston's most beautiful locations.</p></div>
+    <div class="spec-card"><div class="spec-icon">🎓</div><h3>Senior Portraits</h3><p>High school senior photography that captures personality and celebrates the milestone.</p></div>
+    <div class="spec-card"><div class="spec-icon">👨‍👩‍👧</div><h3>Family Sessions</h3><p>Timeless family portraits — candid, genuine, and full of life.</p></div>
+    <div class="spec-card"><div class="spec-icon">🎉</div><h3>Events</h3><p>Corporate events, milestone celebrations, and private parties beautifully documented.</p></div>
+    <div class="spec-card"><div class="spec-icon">🍼</div><h3>Maternity & Newborn</h3><p>Soft, warm imagery to celebrate the arrival and early days of new life.</p></div>
+  </div>
+</section>
+<section class="process">
+  <div class="section-title">How It <em>Works</em></div>
+  <div class="divider"></div>
+  <p class="section-sub">Simple from booking to delivery</p>
+  <div class="process-steps">
+    <div class="step"><div class="step-num">1</div><h3>Connect</h3><p>Reach out and tell me about your session. I respond within 24 hours.</p></div>
+    <div class="step"><div class="step-num">2</div><h3>Plan Together</h3><p>We discuss location, timing, style, and everything that makes your session uniquely yours.</p></div>
+    <div class="step"><div class="step-num">3</div><h3>The Session</h3><p>I guide you through the session so you feel natural, comfortable, and confident in front of the camera.</p></div>
+    <div class="step"><div class="step-num">4</div><h3>Your Gallery</h3><p>Beautifully edited images delivered to your private online gallery within the agreed timeframe.</p></div>
+  </div>
+</section>
+<section class="reviews">
+  <div class="section-title">What Clients <em>Say</em></div>
+  <div class="divider"></div>
+  <p class="section-sub">Real couples · Real families · Real moments</p>
+  <div class="reviews-grid">
+    <div class="review"><div class="stars">★★★★★</div><p>"Kory captured our wedding day beyond anything we imagined. Every photo tells a story — I cry every time I look through the gallery. Absolutely perfect."</p><div class="reviewer">— Sarah & James, Houston</div></div>
+    <div class="review"><div class="stars">★★★★★</div><p>"Our family session was so easy and fun. The photos look like something out of a magazine. Kory has a gift for making everyone feel comfortable and natural."</p><div class="reviewer">— The Williams Family, Sugar Land</div></div>
+    <div class="review"><div class="stars">★★★★★</div><p>"Senior portraits were exactly what I wanted. Kory listened to my ideas, suggested great locations, and delivered images I'll keep forever."</p><div class="reviewer">— Brianna T., Katy</div></div>
+  </div>
+</section>
+<section class="contact">
+  <div class="contact-inner">
+    <div class="section-title">Let's Create Something <em>Beautiful</em></div>
+    <div class="divider"></div>
+    <p style="color:#aaa;font-size:14px;margin-top:12px;font-weight:300;">Houston, TX & surrounding areas · Available for travel</p>
+    <div class="contact-grid">
+      <div class="contact-item"><h4>Phone</h4><p><a href="tel:7135163014">(713) 516-3014</a></p></div>
+      <div class="contact-item"><h4>Email</h4><p><a href="mailto:kory@addisonjphotography.com">kory@addisonjphotography.com</a></p></div>
+      <div class="contact-item"><h4>Studio</h4><p>401 Louisiana St., Suite 103<br>Houston, TX</p></div>
+    </div>
+    <a href="#" class="book-btn">Book Your Session</a>
+  </div>
+</section>
+<footer>© 2026 Addison J. Photography · Houston, TX · Site by Skystone Digital</footer>
+</body>
+</html>
